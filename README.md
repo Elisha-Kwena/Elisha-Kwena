@@ -7,7 +7,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=F87171&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Elisha+Kwena;Full-Stack+Developer+%7C+Educator;Django+%7C+Next.js+%7C+TypeScript;Building+software+for+real+Kenyan+businesses" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=F87171&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Elisha+Kwena;Full-Stack+Developer+%7C+Educator;Django+%7C+Laravel+%7C+Next.js+%7C+React+Native;Building+software+for+real+Kenyan+businesses" alt="Typing animation" />
 </a>
 
 <p>
@@ -20,32 +20,33 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:user.svg?color=%23ef4444" height="26" align="top" /> About Me
+## <img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/user.svg" height="26" align="top" /> About Me
 
 I'm **Elisha Kwena**, a full-stack developer from Kenya who turns business problems into fast, reliable web applications. I build the whole product: the REST API, the database, the payments and the interface people actually use.
 
-<img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%23ef4444" height="18" align="top" /> &nbsp;Undergraduate, **BSc Computer Science** at **Kisii University**<br/>
-<img src="https://api.iconify.design/lucide:presentation.svg?color=%23ef4444" height="18" align="top" /> &nbsp;**ICT teacher**: I teach Grade 10 computer skills, so I explain technical ideas clearly<br/>
-<img src="https://api.iconify.design/lucide:layers.svg?color=%23ef4444" height="18" align="top" /> &nbsp;Specialise in **Django REST Framework** backends and **Next.js / TypeScript** frontends<br/>
-<img src="https://api.iconify.design/lucide:smartphone.svg?color=%23ef4444" height="18" align="top" /> &nbsp;Build for the Kenyan market: **M-Pesa** payments, **KES** pricing, local workflows<br/>
-<img src="https://api.iconify.design/lucide:rocket.svg?color=%23ef4444" height="18" align="top" /> &nbsp;Currently shipping marketplaces, e-commerce platforms and school systems<br/>
-<img src="https://api.iconify.design/lucide:handshake.svg?color=%23ef4444" height="18" align="top" /> &nbsp;Open to freelance projects and collaborations
+<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/graduation-cap.svg" height="18" align="top" /> &nbsp;Undergraduate, **BSc Computer Science** at **Kisii University**<br/>
+<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/presentation.svg" height="18" align="top" /> &nbsp;**ICT teacher**: I teach Grade 10 computer skills, so I explain technical ideas clearly<br/>
+<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/layers.svg" height="18" align="top" /> &nbsp;Specialise in **Django REST Framework** backends and **Next.js / TypeScript** frontends<br/>
+<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/smartphone.svg" height="18" align="top" /> &nbsp;Build for the Kenyan market: **M-Pesa** payments, **KES** pricing, local workflows<br/>
+<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/smartphone.svg" height="18" align="top" /> &nbsp;Also build **cross-platform mobile apps** with **React Native**, and PHP backends with **Laravel**<br/>
+<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/rocket.svg" height="18" align="top" /> &nbsp;Currently shipping marketplaces, e-commerce platforms and school systems<br/>
+<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/handshake.svg" height="18" align="top" /> &nbsp;Open to freelance projects and collaborations
 
 ---
 
-## <img src="https://api.iconify.design/lucide:briefcase.svg?color=%23ef4444" height="26" align="top" /> What I Can Build For You
+## <img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/briefcase.svg" height="26" align="top" /> What I Can Build For You
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://api.iconify.design/lucide:globe.svg?color=%23ef4444" height="20" align="top" /> **Web Applications**<br/>
+<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/globe.svg" height="20" align="top" /> **Web Applications**<br/>
 Full-stack apps with clean, responsive interfaces and solid architecture.
 
 </td>
 <td width="50%" valign="top">
 
-<img src="https://api.iconify.design/lucide:server.svg?color=%23ef4444" height="20" align="top" /> **REST APIs & Backends**<br/>
+<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/server.svg" height="20" align="top" /> **REST APIs & Backends**<br/>
 Secure, well-documented Django REST Framework APIs with authentication.
 
 </td>
@@ -53,14 +54,28 @@ Secure, well-documented Django REST Framework APIs with authentication.
 <tr>
 <td valign="top">
 
-<img src="https://api.iconify.design/lucide:shopping-cart.svg?color=%23ef4444" height="20" align="top" /> **E-commerce & Marketplaces**<br/>
+<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/shopping-cart.svg" height="20" align="top" /> **E-commerce & Marketplaces**<br/>
 Online shops, wallets, orders and M-Pesa payment flows.
 
 </td>
 <td valign="top">
 
-<img src="https://api.iconify.design/lucide:school.svg?color=%23ef4444" height="20" align="top" /> **Management Systems**<br/>
+<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/school.svg" height="20" align="top" /> **Management Systems**<br/>
 School, inventory and business systems tailored to how you work.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/smartphone.svg" height="20" align="top" /> **Mobile Apps**<br/>
+Cross-platform Android and iOS apps built with React Native.
+
+</td>
+<td valign="top">
+
+<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/code-xml.svg" height="20" align="top" /> **Laravel & PHP Solutions**<br/>
+Custom PHP / Laravel backends, admin panels and business tools.
 
 </td>
 </tr>
@@ -68,13 +83,13 @@ School, inventory and business systems tailored to how you work.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:folder-code.svg?color=%23ef4444" height="26" align="top" /> Featured Projects
+## <img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/folder-code.svg" height="26" align="top" /> Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide:briefcase-business.svg?color=%23ef4444" height="22" align="top" /> ComradeGig
+### <img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/briefcase-business.svg" height="22" align="top" /> ComradeGig
 
 A campus freelance marketplace for Kenyan university students. Clients post gigs, student freelancers complete them, and the platform earns a fee on each job.
 
@@ -82,12 +97,12 @@ A campus freelance marketplace for Kenyan university students. Clients post gigs
 ![CSS](https://img.shields.io/badge/CSS-B91C1C?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-991B1B?style=flat-square&logo=javascript&logoColor=white)
 
-[<img src="https://api.iconify.design/lucide:github.com.svg?color=%23ef4444" height="14" /> View repository](https://github.com/Elisha-Kwena/ComradeGig)
+[<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/git-branch.svg" height="14" /> View repository](https://github.com/Elisha-Kwena/ComradeGig)
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide:pen-line.svg?color=%23ef4444" height="22" align="top" /> InkGrip
+### <img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/pen-line.svg" height="22" align="top" /> InkGrip
 
 A paid writing-task marketplace with task listings, a user wallet and M-Pesa / PayPal payments. Next.js frontend with a Django REST Framework backend.
 
@@ -95,14 +110,14 @@ A paid writing-task marketplace with task listings, a user wallet and M-Pesa / P
 ![Django](https://img.shields.io/badge/Django-B91C1C?style=flat-square&logo=django&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-991B1B?style=flat-square&logo=typescript&logoColor=white)
 
-[<img src="https://api.iconify.design/lucide:github.com.svg?color=%23ef4444" height="14" /> View repository](https://github.com/Elisha-Kwena/InkGrip)
+[<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/git-branch.svg" height="14" /> View repository](https://github.com/Elisha-Kwena/InkGrip)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide:armchair.svg?color=%23ef4444" height="22" align="top" /> Cushio
+### <img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/armchair.svg" height="22" align="top" /> Cushio
 
 A Kenyan furniture e-commerce platform with product catalogue, cart and orders. Django REST Framework API powering a Next.js storefront.
 
@@ -110,12 +125,12 @@ A Kenyan furniture e-commerce platform with product catalogue, cart and orders. 
 ![Django](https://img.shields.io/badge/Django-B91C1C?style=flat-square&logo=django&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-991B1B?style=flat-square&logo=tailwindcss&logoColor=white)
 
-[<img src="https://api.iconify.design/lucide:github.com.svg?color=%23ef4444" height="14" /> View repository](https://github.com/Elisha-Kwena/Cushio)
+[<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/git-branch.svg" height="14" /> View repository](https://github.com/Elisha-Kwena/Cushio)
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide:school.svg?color=%23ef4444" height="22" align="top" /> ElimuHub
+### <img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/school.svg" height="22" align="top" /> ElimuHub
 
 A school management platform built around the Kenyan CBC curriculum, covering learners, classes, assessment and reporting.
 
@@ -123,14 +138,14 @@ A school management platform built around the Kenyan CBC curriculum, covering le
 ![Django](https://img.shields.io/badge/Django-B91C1C?style=flat-square&logo=django&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-991B1B?style=flat-square&logo=typescript&logoColor=white)
 
-[<img src="https://api.iconify.design/lucide:github.com.svg?color=%23ef4444" height="14" /> View repository](https://github.com/Elisha-Kwena/ElimuHub)
+[<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/git-branch.svg" height="14" /> View repository](https://github.com/Elisha-Kwena/ElimuHub)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide:store.svg?color=%23ef4444" height="22" align="top" /> Konjani
+### <img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/store.svg" height="22" align="top" /> Konjani
 
 A Kenyan e-commerce platform with a Next.js frontend and a carefully designed database schema, in active development.
 
@@ -138,19 +153,19 @@ A Kenyan e-commerce platform with a Next.js frontend and a carefully designed da
 ![TypeScript](https://img.shields.io/badge/TypeScript-B91C1C?style=flat-square&logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-991B1B?style=flat-square&logo=postgresql&logoColor=white)
 
-[<img src="https://api.iconify.design/lucide:github.com.svg?color=%23ef4444" height="14" /> View repository](https://github.com/Elisha-Kwena/Konjani)
+[<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/git-branch.svg" height="14" /> View repository](https://github.com/Elisha-Kwena/Konjani)
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide:baby.svg?color=%23ef4444" height="22" align="top" /> OneStepKid Babyshop
+### <img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/baby.svg" height="22" align="top" /> OneStepKid Babyshop
 
 An online baby-products shop with a clean, parent-friendly shopping experience.
 
 ![E-commerce](https://img.shields.io/badge/E--commerce-DC2626?style=flat-square&logo=shopify&logoColor=white)
 ![Web App](https://img.shields.io/badge/Web%20App-B91C1C?style=flat-square&logo=googlechrome&logoColor=white)
 
-[<img src="https://api.iconify.design/lucide:github.com.svg?color=%23ef4444" height="14" /> View repository](https://github.com/Elisha-Kwena/onestepkid-babyshop)
+[<img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/git-branch.svg" height="14" /> View repository](https://github.com/Elisha-Kwena/onestepkid-babyshop)
 
 </td>
 </tr>
@@ -164,18 +179,24 @@ An online baby-products shop with a clean, parent-friendly shopping experience.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:wrench.svg?color=%23ef4444" height="26" align="top" /> Tech Stack & Tools
+## <img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/wrench.svg" height="26" align="top" /> Tech Stack & Tools
 
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,ts,js,html,css" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,php,java,c,html,css" />
 </p>
 
 ### Frameworks, Databases & Infrastructure
 
 <p>
-<img src="https://skillicons.dev/icons?i=django,react,nextjs,tailwind,postgres,redis,docker" />
+<img src="https://skillicons.dev/icons?i=django,laravel,react,nextjs,tailwind,postgres,mysql,redis,docker" />
+</p>
+
+### Mobile
+
+<p>
+<img src="https://img.shields.io/badge/React%20Native-DC2626?style=for-the-badge&logo=react&logoColor=white" />
 </p>
 
 ### Dev Tools
@@ -186,7 +207,7 @@ An online baby-products shop with a clean, parent-friendly shopping experience.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:chart-no-axes-combined.svg?color=%23ef4444" height="26" align="top" /> GitHub Statistics
+## <img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/chart-no-axes-combined.svg" height="26" align="top" /> GitHub Statistics
 
 <div align="center">
 
@@ -210,7 +231,7 @@ An online baby-products shop with a clean, parent-friendly shopping experience.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:mail.svg?color=%23ef4444" height="26" align="top" /> Let's Work Together
+## <img src="https://raw.githubusercontent.com/Elisha-Kwena/Elisha-Kwena/main/assets/icons/mail.svg" height="26" align="top" /> Let's Work Together
 
 Have a product idea, a business that needs a system, or a project to ship? Reach out and let's talk.
 
